@@ -1,1 +1,1 @@
-Welcome to the LR3 wiki!
+Игра "Правда или вымысел"
